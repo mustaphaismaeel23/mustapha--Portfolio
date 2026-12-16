@@ -7,6 +7,7 @@ A light, minimal, responsive personal portfolio for Mustapha Ismail (Dev.Musteey
 - Responsive single-page portfolio
 - About, skills, projects, experience, services and contact sections
 - Individual project case-study pages
+- Public GitHub source links on project cards and case-study pages
 - Project status labels: Built, In development, Concept and Status to confirm
 - GitHub, LinkedIn and email links
 - SEO metadata and Open Graph basics
@@ -39,8 +40,8 @@ npm run start
 1. Add your professional photo to `public/images/profile.jpg`.
 2. Replace `public/profile.jpg` if you use a different professional photo.
 3. Replace `public/Mustapha-Ismail-Resume.pdf` with the latest verified CV when needed.
-4. Confirm every project status in `src/data/projects.ts`.
-5. Add verified live demo and repository URLs to each project where available.
+4. Update the curated project list and confirm project statuses in `src/data/projects.ts`.
+5. Add verified live demo and repository URLs there; repository links appear on cards and case-study pages.
 6. Update `src/components/Experience.tsx` with confirmed experience and education.
 7. Update `NEXT_PUBLIC_SITE_URL` to the actual Vercel URL in Vercel project settings.
 8. Review all wording and links before publishing.

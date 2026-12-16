@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import { ArrowUpRight, Github } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { projects } from "@/data/projects";
 
@@ -37,9 +37,16 @@ export default function Projects() {
                 <div className="tag-list">
                   {project.technologies.slice(0, 4).map((tech) => <span className="tag" key={tech}>{tech}</span>)}
                 </div>
-                <Link className="text-link" href={`/projects/${project.slug}`}>
-                  View case study <ArrowUpRight size={16} />
-                </Link>
+                <div className="project-links">
+                  <Link className="text-link" href={`/projects/${project.slug}`}>
+                    View case study <ArrowUpRight size={16} />
+                  </Link>
+                  {project.repoUrl && (
+                    <a className="text-link" href={project.repoUrl} target="_blank" rel="noreferrer">
+                      <Github size={15} /> Source code
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}
